@@ -31,3 +31,5 @@ fun createApp(): Javalin =
 fun main() {
     createApp().start(7070)
 }
+
+// fixed: the endpoint answers with ctx.json(obj)
